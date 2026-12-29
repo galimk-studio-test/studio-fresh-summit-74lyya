@@ -1,12 +1,32 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Studio app</title>
-    </head>
-    <body>
-        <div id="app"></div>
-        <script type="module" src="/src/main.js"></script>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Studio One</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="widget-header">
+        <h1>Studio One</h1>
+      </header>
+      <main class="widget-body" aria-live="polite">
+        <section class="state-panel state-data is-visible" aria-label="Studio One">
+          <span class="state-marker" aria-hidden="true"></span>
+        </section>
+        <section class="state-panel state-loading" aria-label="Loading" aria-hidden="true">
+          <span class="skeleton-line" aria-hidden="true"></span>
+        </section>
+        <section class="state-panel state-empty" aria-label="Empty" aria-hidden="true">
+          <p>Nothing to show yet.</p>
+        </section>
+        <section class="state-panel state-error" aria-label="Error" aria-hidden="true">
+          <p>Studio One is unavailable right now.</p>
+        </section>
+        <p class="stale-indicator" aria-live="polite">Content may be out of date.</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
